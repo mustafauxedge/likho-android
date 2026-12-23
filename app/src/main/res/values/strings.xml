@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">লিখো</string>
+    <string name="accessibility_description">লিখো: অন্য অ্যাপে লেখা select করলে ছোট্ট লিখো বোতাম দেখায়। ট্যাপ করলে বাংলা ⇄ English অনুবাদ, grammar ঠিক আর rewrite পাওয়া যায়। শুধু select করা লেখাটাই পড়া হয়, কোথাও পাঠানো হয় না — অনুবাদের জন্য আপনার নিজের Gemini key দিয়ে Google-এ যায়।</string>
+</resources>
